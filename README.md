@@ -3,17 +3,17 @@
 Free, auto-updated list of **live-tested** HTTP, HTTPS, SOCKS4 and SOCKS5 proxies, sorted by latency. Updated every 3 hours by GitHub Actions from the [Dahono free proxy feed](https://router.dahono.com/proxy/free).
 
 <!-- stats:start -->
-_Last update: **2026-12-18 09:34 UTC** · **3,543** live proxies · **110** countries_
+_Last update: **2026-12-18 17:44 UTC** · **4,954** live proxies · **122** countries_
 
 | Protocol | Proxies | Raw list |
 | --- | ---: | --- |
-| HTTP | 1,847 | [`proxies/http.txt`](proxies/http.txt) |
-| HTTPS | 1,416 | [`proxies/https.txt`](proxies/https.txt) |
-| SOCKS4 | 583 | [`proxies/socks4.txt`](proxies/socks4.txt) |
-| SOCKS5 | 443 | [`proxies/socks5.txt`](proxies/socks5.txt) |
-| All | 3,543 | [`proxies/all.txt`](proxies/all.txt) |
+| HTTP | 2,668 | [`proxies/http.txt`](proxies/http.txt) |
+| HTTPS | 2,538 | [`proxies/https.txt`](proxies/https.txt) |
+| SOCKS4 | 684 | [`proxies/socks4.txt`](proxies/socks4.txt) |
+| SOCKS5 | 493 | [`proxies/socks5.txt`](proxies/socks5.txt) |
+| All | 4,954 | [`proxies/all.txt`](proxies/all.txt) |
 
-Top countries: [ID](countries/ID.txt) 922 · [US](countries/US.txt) 469 · [TR](countries/TR.txt) 228 · [IN](countries/IN.txt) 141 · [CO](countries/CO.txt) 106 · [BR](countries/BR.txt) 96 · [PH](countries/PH.txt) 88 · [MX](countries/MX.txt) 80 · [CN](countries/CN.txt) 78 · [TH](countries/TH.txt) 74
+Top countries: [ID](countries/ID.txt) 1,285 · [US](countries/US.txt) 501 · [IN](countries/IN.txt) 203 · [CO](countries/CO.txt) 199 · [BR](countries/BR.txt) 189 · [PH](countries/PH.txt) 172 · [TR](countries/TR.txt) 163 · [TH](countries/TH.txt) 143 · [BD](countries/BD.txt) 137 · [MX](countries/MX.txt) 131
 <!-- stats:end -->
 
 ## Raw lists
